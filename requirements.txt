@@ -1,0 +1,7 @@
+# SentimentIQ — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+streamlit>=1.32.0        # Web UI framework
+vaderSentiment>=3.3.2    # Primary NLP engine (works offline, no API key)
+textblob>=0.18.0         # Secondary engine (subjectivity score)
+pandas>=2.0.0            # History export to CSV
